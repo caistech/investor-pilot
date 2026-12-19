@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.86.1",
-    "@caistech/ai-client": "^0.1.0",
+    "@caistech/ai-client": "^0.3.1",
     "@caistech/apollo-people": "^0.1.0",
     "@caistech/brave-search": "^0.1.0",
     "@caistech/corporate-components": "^0.3.0",
